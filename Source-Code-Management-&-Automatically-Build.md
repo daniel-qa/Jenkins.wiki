@@ -1,0 +1,1 @@
+https://alston1056.medium.com/jenkins-%E5%8E%9F%E5%A7%8B%E7%A2%BC%E7%AE%A1%E7%90%86%E8%88%87%E8%87%AA%E5%8B%95%E5%BB%BA%E7%BD%AE-bd736e8975a6
