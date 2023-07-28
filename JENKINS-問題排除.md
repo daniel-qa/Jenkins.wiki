@@ -1,5 +1,14 @@
 ## JENKINS 問題排除
 
+* Jenkins 不能啟動時，用命令列啟動，查看錯誤訊息，以下為 JAVA 不符合最低要求造成
+```
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF8
+Running with Java 8 from C:\Program Files\Java\jdk1.8.0_201\jre, which is older than the minimum required version (Java 11).
+Supported Java versions are: [11, 17]
+See https://jenkins.io/redirect/java-support/ for more information.
+```
+安裝JAVA 最低要求版本,即可解決
+
 
 ### 啟動錯誤，錯誤 1067
 
