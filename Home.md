@@ -4,7 +4,7 @@ https://www.jenkins.io/zh/doc/upgrade-guide/
 ```
 Jenkins 自身 (Jenkins core)
 ```
-### [JENKINS 匯入專案項目]()
+### [JENKINS 匯入專案項目](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E5%8C%AF%E5%85%A5%E5%B0%88%E6%A1%88%E9%A0%85%E7%9B%AE)
 
 ### [問題排除](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
 
