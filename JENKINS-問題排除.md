@@ -10,9 +10,11 @@
 
 在 Windows 10 上，您可以使用以下步驟來通過命令行方式啟動 Jenkins：
 
-打開命令提示字元或 PowerShell：按下 Win + R 鍵，輸入 "cmd" 或 "PowerShell"，然後按下 Enter 鍵，以打開命令提示字元或 PowerShell。
+打開命令提示字元或 PowerShell：按下 Win + R 鍵，輸入 "cmd" 或 "PowerShell"，
+然後按下 Enter 鍵，以打開命令提示字元或 PowerShell。
 
-移動到 Jenkins 安裝目錄：使用 cd 命令切換到 Jenkins 的安裝目錄。假設 Jenkins 安裝在 C:\Program Files (x86)\Jenkins，則命令如下：
+移動到 Jenkins 安裝目錄：使用 cd 命令切換到 Jenkins 的安裝目錄。
+假設 Jenkins 安裝在 C:\Program Files (x86)\Jenkins，則命令如下：
 
 cd "C:\Program Files (x86)\Jenkins"
 啟動 Jenkins 服務：在 Jenkins 的安裝目錄中，使用以下命令來啟動 Jenkins 服務：
