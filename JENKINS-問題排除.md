@@ -13,6 +13,15 @@ See https://jenkins.io/redirect/java-support/ for more information.
 
 * [Download the Microsoft Build of OpenJDK](https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17)
 
+* 查看 java 安裝位置
+```
+where java 
+```
+還要設定 JAVA_HOME,CLASSPATH
+才能正常執行
+
+
+
 ### 啟動錯誤，錯誤 1067
 
 
