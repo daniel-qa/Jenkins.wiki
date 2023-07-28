@@ -18,9 +18,9 @@
 
 cd "C:\Program Files (x86)\Jenkins"
 啟動 Jenkins 服務：在 Jenkins 的安裝目錄中，使用以下命令來啟動 Jenkins 服務：
-bash
-Copy code
+
 java -jar jenkins.war
+
 這將啟動 Jenkins 服務，並且您應該在命令行中看到 Jenkins 開始運行。Jenkins 將在默認的 8080 端口上運行。
 
 訪問 Jenkins：完成啟動後，您可以在瀏覽器中輸入 http://localhost:8080/ 來訪問 Jenkins 管理界面。
