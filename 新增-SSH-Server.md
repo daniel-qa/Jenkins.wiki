@@ -12,9 +12,12 @@ Publish over SSH
 ```
 前往 Jenkins 的管理頁面，
 
-選擇「Manage Jenkins」> 「Manage Plugins」> 「Available」，然後搜尋「SSH」。安裝「SSH plugin」插件。
+選擇「Manage Jenkins」> 「Manage Plugins」> 「Available」，然後搜尋「SSH」。
 
-publish over ssh
+安裝「SSH plugin」插件。
+
+「publish over ssh」
+
 ```
 2. 建立 SSH 金鑰：
 ```
