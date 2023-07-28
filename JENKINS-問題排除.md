@@ -9,7 +9,7 @@ See https://jenkins.io/redirect/java-support/ for more information.
 ```
 安裝JAVA 最低要求版本,即可解決
 
-> 還要設定 **JAVA_HOME,CLASSPATH**，才能正常執行
+> 還要設定 **JAVA_HOME,CLASSPATH**，才能正常執行 (一般設定 JAVA_HOME 就可以)
 
 
 * [Java版本歷史](https://zh.wikipedia.org/zh-tw/Java%E7%89%88%E6%9C%AC%E6%AD%B7%E5%8F%B2)
