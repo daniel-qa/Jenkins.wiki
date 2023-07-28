@@ -5,3 +5,24 @@
 
 
 殺掉排程，使用 root 權限啟動
+
+```
+
+在 Windows 10 上，您可以使用以下步驟來通過命令行方式啟動 Jenkins：
+
+打開命令提示字元或 PowerShell：按下 Win + R 鍵，輸入 "cmd" 或 "PowerShell"，然後按下 Enter 鍵，以打開命令提示字元或 PowerShell。
+
+移動到 Jenkins 安裝目錄：使用 cd 命令切換到 Jenkins 的安裝目錄。假設 Jenkins 安裝在 C:\Program Files (x86)\Jenkins，則命令如下：
+
+cd "C:\Program Files (x86)\Jenkins"
+啟動 Jenkins 服務：在 Jenkins 的安裝目錄中，使用以下命令來啟動 Jenkins 服務：
+bash
+Copy code
+java -jar jenkins.war
+這將啟動 Jenkins 服務，並且您應該在命令行中看到 Jenkins 開始運行。Jenkins 將在默認的 8080 端口上運行。
+
+訪問 Jenkins：完成啟動後，您可以在瀏覽器中輸入 http://localhost:8080/ 來訪問 Jenkins 管理界面。
+請注意，上述步驟假設您已經安裝了 Java Runtime Environment (JRE) 或 Java Development Kit (JDK)。
+
+如果您還沒有安裝 Java，請先下載並安裝 Java，然後再執行上述命令。
+```
