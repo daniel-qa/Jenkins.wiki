@@ -18,3 +18,10 @@
 请确保在复制项目文件夹前备份 Jenkins 的数据和配置，以防止不可预料的问题。
 
 **某些插件或配置可能需要进行适当的调整或更新。**
+
+
+* jenkins 透過 url 重啟
+
+```
+http://your-jenkins-server/restart
+```
