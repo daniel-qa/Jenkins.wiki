@@ -9,6 +9,9 @@ See https://jenkins.io/redirect/java-support/ for more information.
 ```
 安裝JAVA 最低要求版本,即可解決
 
+* [Java版本歷史](https://zh.wikipedia.org/zh-tw/Java%E7%89%88%E6%9C%AC%E6%AD%B7%E5%8F%B2)
+
+* [Download the Microsoft Build of OpenJDK](https://learn.microsoft.com/en-us/java/openjdk/download#openjdk-17)
 
 ### 啟動錯誤，錯誤 1067
 
