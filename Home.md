@@ -5,7 +5,7 @@ https://www.jenkins.io/zh/doc/upgrade-guide/
 Jenkins 自身 (Jenkins core)
 ```
 
-### [問題排除]()
+### [問題排除](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
 
 ### Source Code Management & Automatically Build
 
