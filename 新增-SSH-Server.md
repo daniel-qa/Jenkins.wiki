@@ -42,7 +42,8 @@ Publish over SSH
 ssh -i /path/to/ssh/key user@remote-server "command_to_execute"
 
 其中 /path/to/ssh/key 是你建立的 SSH 金鑰的路徑，
-user 是遠端伺服器的使用者名稱，remote-server 是遠端伺服器的 IP 位址或主機名，command_to_execute 是你想要在遠端伺服器上執行的指令。
+user 是遠端伺服器的使用者名稱，remote-server 是遠端伺服器的 IP 位址或主機名，
+command_to_execute 是你想要在遠端伺服器上執行的指令。
 
 儲存設定：
 完成設定後，儲存專案設定。
