@@ -7,15 +7,17 @@ Publish over SSH
 
 ### Jenkins 呼叫遠端程式並透過 SSH 執行
 
-```
-1.確保已安裝 Jenkins SSH 插件：
 
+1.確保已安裝 Jenkins SSH 插件：
+```
 前往 Jenkins 的管理頁面，
 
 選擇「Manage Jenkins」> 「Manage Plugins」> 「Available」，然後搜尋「SSH」。安裝「SSH plugin」插件。
 
+publish over ssh
+```
 2. 建立 SSH 金鑰：
-
+```
 在 Jenkins 主機上，建立一個 SSH 金鑰對。你可以使用 ssh-keygen 指令來完成此步驟。確保 Jenkins 使用者可以存取該金鑰對。
 
 3. 新增遠端 SSH 伺服器：
