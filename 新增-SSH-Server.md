@@ -4,3 +4,37 @@
 Jenkins -> 組態設定
 
 Publish over SSH
+
+### Jenkins 呼叫遠端程式並透過 SSH 執行
+
+```
+在 Jenkins 中呼叫遠端程式並透過 SSH 執行，你可以使用 Jenkins 的 SSH 插件來實現。以下是逐步指南：
+
+確保已安裝 Jenkins SSH 插件：
+前往 Jenkins 的管理頁面，選擇「Manage Jenkins」> 「Manage Plugins」> 「Available」，然後搜尋「SSH」。安裝「SSH plugin」插件。
+
+建立 SSH 金鑰：
+在 Jenkins 主機上，建立一個 SSH 金鑰對。你可以使用 ssh-keygen 指令來完成此步驟。確保 Jenkins 使用者可以存取該金鑰對。
+
+新增遠端 SSH 伺服器：
+在 Jenkins 管理頁面，選擇「Manage Jenkins」> 「Configure System」。在「SSH remote hosts」部分，新增你想要遠端連線的伺服器。請提供該伺服器的 IP 位址、SSH 使用者名稱、SSH 金鑰等資訊。
+
+建立 Jenkins 專案：
+在 Jenkins 首頁，選擇「New Item」建立新的專案。選擇「Freestyle project」或其他專案類型。
+
+在專案設定中配置 SSH 執行：
+
+在專案設定中，選擇「Restrict where this project can be run」，並輸入遠端伺服器的名稱或標籤，確保該專案會在遠端伺服器執行。
+
+在「Build」區塊中，新增一個「Execute shell」步驟。
+
+在該步驟的「Command」欄位，輸入你想要在遠端伺服器執行的指令。這裡你可以使用 SSH 指令來達到目的，例如：
+
+ssh -i /path/to/ssh/key user@remote-server "command_to_execute"
+其中 /path/to/ssh/key 是你建立的 SSH 金鑰的路徑，user 是遠端伺服器的使用者名稱，remote-server 是遠端伺服器的 IP 位址或主機名，command_to_execute 是你想要在遠端伺服器上執行的指令。
+
+儲存設定：
+完成設定後，儲存專案設定。
+
+現在，當你建立這個 Jenkins 專案時，Jenkins 將會透過 SSH 連線到遠端伺服器並執行你指定的遠端程式。請確保 Jenkins 主機可以連線到遠端伺服器並且能夠正確使用 SSH 金鑰進行驗證。
+```
