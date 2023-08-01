@@ -22,7 +22,10 @@ Passphrase / Password: Server 的使用者之密碼
 
 ***
 
-* 建立 Jenkins 專案：
+* **使用 Publish Over SSH** 
+
+
+建立 Jenkins 專案：
 
 建立新的專案。選擇「Freestyle project」或其他專案類型。
 
