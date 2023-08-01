@@ -35,7 +35,7 @@ Passphrase / Password: Server 的使用者之密碼
 
 並輸入遠端伺服器的名稱或標籤，確保該專案會在遠端伺服器執行。
 
-在「Build」區塊中，新增一個「Execute shell」步驟。
+在「**Build**」區塊中，新增一個「**Execute shell**」步驟。
 
 在該步驟的「Command」欄位，輸入你想要在遠端伺服器執行的指令。這裡你可以使用 SSH 指令來達到目的，例如：
 
