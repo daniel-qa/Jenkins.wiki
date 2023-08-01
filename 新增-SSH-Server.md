@@ -51,3 +51,12 @@ command_to_execute 是你想要在遠端伺服器上執行的指令。
 現在，當你建立這個 Jenkins 專案時，Jenkins 將會透過 SSH 連線到遠端伺服器並執行你指定的遠端程式。
 
 ```
+
+```
+
+* 手動觸發 Build Error
+
+```
+# Toggle Jenkins Fail
+raise RuntimeError(ErrStr)   # raise ErrorType(" Error Message ")
+```
