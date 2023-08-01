@@ -9,6 +9,15 @@ https://ithelp.ithome.com.tw/articles/10306522
 
 我們到 管理 Jenkins 的 System Configuration 中，在最下方的設置可以看到 Publish over SSH，點選新增後，我們來逐一填上需要的配置:
 
+SSH Server Name: 為要連線的 Server 命名，這裡命名為 SIT188
+```
+Hostname: 為要連線的 Server 的 IP 地址，這裡輸入 192.168.1.188
+Username: Server 的使用者名稱
+Check box 勾選 Use password authentication, or use a different key
+Passphrase / Password: Server 的使用者之密碼
+```
+配置好後，可以點選 Test Configuration 來連線測試，記得 192.168.1.188 那台要先開機...不然就會和我一樣尷尬了 10 幾分鐘。
+
 ***
 * 新增 SSH Server
 
