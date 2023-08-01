@@ -1,7 +1,12 @@
+https://ithelp.ithome.com.tw/articles/10306522
+
 使用 Publish Over SSH 能夠用兩種方法，第一種是創建與配置公鑰與私鑰，第二種則是將 SIT 機器的 User 帳號密碼存在 Jenkins 內在要遠端登入時使用。
 
 本次將會以第二種方法展示，若有網域與憑證的話也能夠使用第一種方式。
 
+
+
+***
 * 新增 SSH Server
 
 
