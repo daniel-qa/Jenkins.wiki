@@ -13,7 +13,15 @@ SMTP 伺服器寫下: **smtp.gmail.com**
 SMTP 填寫 **465**
 
 
-* Outlook
+### Outlook SMTP
+
+```
+SMTP 伺服器名稱：smtp-mail.outlook.com
+
+SMTP 連接埠：587
+
+SMTP 加密方法： STARTTLS
+```
 
 O365邮箱需要使用STARTTLS协议发送邮件，默认不支持。
 
