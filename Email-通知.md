@@ -5,6 +5,7 @@ https://ithelp.ithome.com.tw/m/articles/10272572
 首先如果沒有安裝mail插件的話可以安裝下列插件幫助你順利實做此功能。
 
 >Mailer
+
 >Email Extension Template
 
 
