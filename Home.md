@@ -10,7 +10,7 @@ Jenkins 自身 (Jenkins core)
 
 ### [Postman](https://github.com/daniel-qa/Jenkins/wiki/Postman)
 
-### [Email 通知]()
+### [Email 通知](https://github.com/daniel-qa/Jenkins/wiki/Email-%E9%80%9A%E7%9F%A5)
 
 
 ### [問題排除](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
