@@ -27,6 +27,10 @@ O365邮箱需要使用STARTTLS协议发送邮件，默认不支持。
 
 * 解决办法：
 
+```
+-Dmail.smtp.starttls.enable=true
+```
+
 修改jenkins.xml文件，添加一行配置 **-Dmail.smtp.starttls.enable=true**，开启对 **starttls** 的支持
 原配置文件
 
