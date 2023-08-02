@@ -57,3 +57,26 @@ O365邮箱需要使用STARTTLS协议发送邮件，默认不支持。
 
 之後就可以使用指定的設置發送郵件了。
 ```
+
+***
+
+* 如何測試 StartTLS？
+
+提前測試以確保服務器能夠處理 StartTLS 非常重要。如果它無法處理 StartTLS，您可能會意外發送大量未加密的電子郵件，因此很容易受到攻擊。
+
+下面是如何從 SendGrid 的 SMTP 服務器測試 StartTLS 的示例。
+```
+$ telnet smtp.sendgrid.net 25
+Trying 167.89.118.58...
+Connected to smtp.sendgrid.net.
+Escape character is '^]'.
+220 SG ESMTP service ready at ismtpd0017p1las1.sendgrid.net
+EHLO
+250-smtp.sendgrid.net
+250-8BITMIME
+250-PIPELINING
+250-SIZE 31457280
+250-STARTTLS
+250-AUTH PLAIN LOGIN
+250 AUTH=PLAIN LOGIN
+```
