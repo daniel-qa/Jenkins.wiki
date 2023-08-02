@@ -8,6 +8,6 @@ SMTP 伺服器寫下: **smtp.gmail.com**
 
 勾選 **Use SMTP Authentication** 並輸入寄信人的Gmail帳號密碼。
 
-勾選 使用SSL
+勾選 使用 **SSL**
 
-SMTP 填寫465
+SMTP 填寫 **465**
