@@ -13,6 +13,25 @@ SMTP 伺服器寫下: **smtp.gmail.com**
 SMTP 填寫 **465**
 
 
+* Outlook
+
+O365邮箱需要使用STARTTLS协议发送邮件，默认不支持。
+
+* 解决办法：
+
+修改jenkins.xml文件，添加一行配置 **-Dmail.smtp.starttls.enable=true**，开启对 **starttls** 的支持
+原配置文件
+
+```
+<arguments>-Xrs -Xmx256m -Dhudson.lifecycle=hudson.lifecycle.WindowsServiceLifecycle -jar "D:\Jenkins\jenkins.war" --httpPort=8080 --webroot="%LocalAppData%\Jenkins\war"</arguments>
+```
+修改为
+
+```
+<arguments>-Xrs -Xmx256m -Dhudson.lifecycle=hudson.lifecycle.WindowsServiceLifecycle -Dmail.smtp.starttls.enable=true -jar "D:\Jenkins\jenkins.war" --httpPort=8080 --webroot="%LocalAppData%\Jenkins\war"</arguments>
+```
+重启Jenkins，邮件发送成功。
+
 
 * Gmail 的安全應用設定
 ```
