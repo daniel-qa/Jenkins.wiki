@@ -1,3 +1,5 @@
+https://ithelp.ithome.com.tw/m/articles/10272572
+
 ### Email 通知
 
 打開Jenkins，設定Email: 點擊管理 Jenkins > 設定系統 (Configuration) > 拉到下面有一個電子郵件通知(Email Notification)
