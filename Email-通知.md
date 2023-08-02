@@ -45,6 +45,12 @@ O365邮箱需要使用STARTTLS协议发送邮件，默认不支持。
 重启Jenkins，邮件发送成功。
 
 
+* HTTP ERROR 403 No valid crumb was included in the request
+
+
+“全局安全設置”中有一個選項“啟用代理的兼容模式”。這有助於解決我的問題。
+
+
 * Gmail 的安全應用設定
 ```
 “訪問不太安全的應用程序”設置為允許。
