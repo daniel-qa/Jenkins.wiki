@@ -10,6 +10,8 @@ Jenkins 自身 (Jenkins core)
 
 ### [Postman](https://github.com/daniel-qa/Jenkins/wiki/Postman)
 
+### [設置 DingTalk]()
+
 ### [Email 通知](https://github.com/daniel-qa/Jenkins/wiki/Email-%E9%80%9A%E7%9F%A5)
 
 
