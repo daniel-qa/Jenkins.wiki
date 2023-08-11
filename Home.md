@@ -31,3 +31,5 @@ Send files or execute commands over SSH before the build starts
 * 備註:
 
 ### [Jenkins LTS 升级指导 ](https://github.com/daniel-qa/Jenkins/wiki/Jenkins-LTS-%E5%8D%87%E7%BA%A7%E6%8C%87%E5%AF%BC)
+
+### [Jenkins 中文亂碼問題]()
