@@ -13,3 +13,7 @@ https://tw.coderbridge.com/series/1192363370c740e380a5437440013cd5/posts/4903907
 ## 在Jenkins建立Robot Frameowrk任務
 
 1.建立新任務
+
+  test_robot
+
+2.設定任務工作區域, 用來存放每次執行的結果
