@@ -18,4 +18,4 @@ https://tw.coderbridge.com/series/1192363370c740e380a5437440013cd5/posts/4903907
 
 ### 2.設定任務工作區域, 用來存放每次執行的結果
 
-可以選擇設定自定的 workspace
+可以選擇設定自定的 workspace 位置
