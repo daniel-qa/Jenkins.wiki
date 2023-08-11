@@ -1,9 +1,6 @@
 ### Jenkins LTS 升级指导 
  
-https://www.jenkins.io/zh/doc/upgrade-guide/
-```
-Jenkins 自身 (Jenkins core)
-```
+
 ### [JENKINS 系統設定](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E7%B3%BB%E7%B5%B1%E8%A8%AD%E5%AE%9A)
 
 ### [JENKINS 匯入專案項目](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E5%8C%AF%E5%85%A5%E5%B0%88%E6%A1%88%E9%A0%85%E7%9B%AE)
