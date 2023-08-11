@@ -32,4 +32,4 @@ Send files or execute commands over SSH before the build starts
 
 ### [Jenkins LTS 升级指导 ](https://github.com/daniel-qa/Jenkins/wiki/Jenkins-LTS-%E5%8D%87%E7%BA%A7%E6%8C%87%E5%AF%BC)
 
-### [Jenkins 中文亂碼問題]()
+### [Jenkins 中文亂碼問題](https://github.com/daniel-qa/Jenkins/wiki/Jenkins-%E4%B8%AD%E6%96%87%E4%BA%82%E7%A2%BC%E5%95%8F%E9%A1%8C)
