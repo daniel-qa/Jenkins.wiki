@@ -1,4 +1,4 @@
-### Jenkins LTS 升级指导 
+
  
 
 ### [JENKINS 系統設定](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E7%B3%BB%E7%B5%B1%E8%A8%AD%E5%AE%9A)
@@ -25,3 +25,10 @@
 Send files or execute commands over SSH before the build starts
 
 > python + shell script
+
+
+
+***
+* 備註:
+
+### [Jenkins LTS 升级指导 ](https://github.com/daniel-qa/Jenkins/wiki/Jenkins-LTS-%E5%8D%87%E7%BA%A7%E6%8C%87%E5%AF%BC)
