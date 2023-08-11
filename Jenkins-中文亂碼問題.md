@@ -20,3 +20,16 @@ Jenkins 使用許多 **Plugins (外掛) 或 Build steps (建置步驟) 其實都
 但這不可能啊！**因為有許多程式早就以 Unicode 為主了，我舉一個最簡單的例子：Git**
 
 我們使用 **Git 工具建立的每個版本都需要填寫紀錄 ( Log )，而所有的 Git Log 都預設採用 Unicode 編碼，如果你用 Big5 編碼來儲存 Log 訊息，當你 Push 到 GitHub 或其他遠端儲存庫平台後，看到的就只會是亂碼**，所以我可以說：Git 只支援 Unicode 編碼的訊息文字。
+
+
+
+這裡我們最常用的就是 950 代表大五碼 (Big5)，而 65001 就是常見的 [UTF-8](https://en.wikipedia.org/wiki/UTF-8) [Unicode](https://en.wikipedia.org/wiki/Unicode) 編碼。
+
+因此，請開啟你目前所有的 Jenkins 專案組態設定，將自訂的「執行 Windows 批次指令」的第一行都加上以下命令：chcp 65001
+
+```
+chcp 65001
+
+echo 測試中文
+
+```
