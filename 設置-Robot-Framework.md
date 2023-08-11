@@ -7,3 +7,5 @@ https://tw.coderbridge.com/series/1192363370c740e380a5437440013cd5/posts/4903907
 ### 1.安裝 Robot Framework Plugs
 
  安裝 [Robot Framework](https://plugins.jenkins.io/robot)
+
+ 這個選項可以讓我們在工作主頁面看到 Robot Framework的建置結果
