@@ -87,3 +87,11 @@ report\
 
 如果選擇“僅對關鍵測試使用閾值”，則閾值將與關鍵測試的通過率進行比較，而不是與所有測試的通過率進行比較。
 
+***
+###  無法顯示Robot Framework報告
+
+必須對Jenkins做額外設定, 打開Jenkins主頁面, 點選 Manage Jenkins > 找到Script Console
+輸入如下內容, 按下 Run
+```
+  System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "")
+```
