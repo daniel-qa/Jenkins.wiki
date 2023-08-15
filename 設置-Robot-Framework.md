@@ -61,5 +61,21 @@ Jenkins才知道要去哪邊存取這些執行結果
 在 File to archive 中輸入 :
 
 ```
-    report\*.html, report\*.xml
+   report\*.html, report\*.xml
 ```
+* 設定 Directory of Robot output
+
+```
+report\ 
+```
+
+* 設定 Thresholds for build result
+
+下方的 Thresholds for build results 則是一種判定測試總結果為PASS為FAIL的機制
+
+如果設定 80, 那個通過的測試比例若高於或等於 80%, 整體測試結果就是PASS
+
+反之即為Fail
+
+[?](http://192.168.0.244:8080/view/Jobs/job/Monitor%20Skrates%20%E7%99%BB%E5%85%A5/configure#)
+
