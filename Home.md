@@ -2,7 +2,7 @@
 
 > * [環境變數設定](https://github.com/daniel-qa/Jenkins/wiki/%E7%92%B0%E5%A2%83%E8%AE%8A%E6%95%B8%E8%A8%AD%E5%AE%9A)
 
-> * [命令列字碼問題]()
+> * [命令列字碼問題](https://github.com/daniel-qa/Jenkins/wiki/%E5%91%BD%E4%BB%A4%E5%88%97%E5%AD%97%E7%A2%BC%E5%95%8F%E9%A1%8C)
 
 ### [JENKINS 系統設定](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E7%B3%BB%E7%B5%B1%E8%A8%AD%E5%AE%9A)
 
