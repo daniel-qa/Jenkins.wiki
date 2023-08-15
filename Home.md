@@ -2,6 +2,8 @@
 
 > * [環境變數設定](https://github.com/daniel-qa/Jenkins/wiki/%E7%92%B0%E5%A2%83%E8%AE%8A%E6%95%B8%E8%A8%AD%E5%AE%9A)
 
+> * [命令列字碼問題]()
+
 ### [JENKINS 系統設定](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E7%B3%BB%E7%B5%B1%E8%A8%AD%E5%AE%9A)
 
 ### [JENKINS 匯入專案項目](https://github.com/daniel-qa/Jenkins/wiki/JENKINS-%E5%8C%AF%E5%85%A5%E5%B0%88%E6%A1%88%E9%A0%85%E7%9B%AE)
