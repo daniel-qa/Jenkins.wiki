@@ -45,3 +45,21 @@ robot hello.bat
 robot  --name testWEB  --outputdir %WORKSPACE%\report  test.robot 
 
 ```
+
+### 發布 Robot Framework 測試報告
+
+跑完測試腳本後, 還要讓 Jenkins 替我們發布 Robot Framework 的測試報告
+
+在發布測試報告之前, 必須先封存測試後的資料
+
+Jenkins才知道要去哪邊存取這些執行結果
+
+找到 Post-build Actions區塊
+
+點選 Add post-build action > 選擇 Archive the artifacts
+
+在 File to archive 中輸入 :
+
+```
+    report\*.html, report\*.xml
+```
