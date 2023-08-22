@@ -56,7 +56,7 @@ Jenkins才知道要去哪邊存取這些執行結果
 
 找到 Post-build Actions區塊
 
-點選 Add post-build action > 選擇 Archive the artifacts
+點選 **Add post-build action** > 選擇 **Archive the artifacts**
 
 在 File to archive 中輸入 :
 
