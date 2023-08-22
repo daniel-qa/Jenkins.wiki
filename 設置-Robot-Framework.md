@@ -63,7 +63,7 @@ Jenkins才知道要去哪邊存取這些執行結果
 ```
    report\*.html, report\*.xml
 ```
-* 設定 Directory of Robot output
+* 設定 **Directory of Robot output**
 
 ```
 report\ 
