@@ -43,7 +43,6 @@ robot hello.bat
 
 ```
 robot  --name testWEB  --outputdir %WORKSPACE%\report  test.robot 
-
 ```
 
 ### 發布 Robot Framework 測試報告
