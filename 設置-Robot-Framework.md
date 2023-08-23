@@ -1,5 +1,6 @@
 ## 設置 Robot Framework
 
+https://plugins.jenkins.io/robot/
 
 https://tw.coderbridge.com/series/1192363370c740e380a5437440013cd5/posts/4903907a16864f5ebd89077203aee617
 
