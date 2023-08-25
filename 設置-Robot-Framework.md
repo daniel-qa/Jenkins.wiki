@@ -96,7 +96,7 @@ report\
 ```
 * 解决方案：
 ```
-在 jenkins 的 jenkins.xml文件内加入“-Dhudson.model.DirectoryBrowserSupport.CSP=”，最后重启jenkins服务即可
+在 jenkins 的 jenkins.xml文件内，<arguments> 加入“-Dhudson.model.DirectoryBrowserSupport.CSP=”，最后重启jenkins服务即可
 
 一般預設位置
 C:\Program Files\Jenkins\jenkins.xml
