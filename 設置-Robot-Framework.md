@@ -90,7 +90,7 @@ report\
 ***
 ###  無法顯示Robot Framework報告
 
-必須對Jenkins做額外設定, 打開Jenkins主頁面, 點選 Manage Jenkins > 找到Script Console
+必須對Jenkins做額外設定, 打開Jenkins主頁面, 點選 **Manage Jenkins** > 找到 **Script Console**
 輸入如下內容, 按下 Run
 ```
   System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "")
