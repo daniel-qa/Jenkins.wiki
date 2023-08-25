@@ -113,3 +113,8 @@ Opening Robot Framework report failed
 ```
   System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "")
 ```
+
+命令列指令
+```
+java -Dhudson.model.DirectoryBrowserSupport.CSP= -jar jenkins.war
+```
