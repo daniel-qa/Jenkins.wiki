@@ -101,7 +101,6 @@ report\
 一般預設位置
 C:\Program Files\Jenkins\jenkins.xml
 C:\Program Files (x86)\Jenkins\jenkins.xml
-
 ```
 Opening Robot Framework report failed
 
