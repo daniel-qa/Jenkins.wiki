@@ -90,6 +90,16 @@ report\
 ***
 ###  無法顯示Robot Framework報告
 
+* 原因:
+```
+升级jenkins后，jenkins增加的内容安全策略，默认情况下，是禁止执行javascript,css等资源的。
+```
+* 解决方案：
+```
+在 jenkins的jenkins.xml文件内加入“-Dhudson.model.DirectoryBrowserSupport.CSP=”，最后重启jenkins服务即可
+```
+Opening Robot Framework report failed
+
 必須對Jenkins做額外設定, 打開Jenkins主頁面, 點選 **Manage Jenkins** > 找到 **Script Console**
 輸入如下內容, 按下 Run
 ```
