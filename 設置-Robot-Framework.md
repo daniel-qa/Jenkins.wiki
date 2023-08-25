@@ -96,7 +96,8 @@ report\
 ```
 * 解决方案：
 ```
-在 jenkins 的 jenkins.xml文件内，<arguments> 加入“-Dhudson.model.DirectoryBrowserSupport.CSP=”，最后重启jenkins服务即可
+在 jenkins 的 jenkins.xml文件内，<arguments> 加入“-Dhudson.model.DirectoryBrowserSupport.CSP=”，
+最后重启jenkins服务即可
 
 -D後面接參數值
 
