@@ -98,6 +98,9 @@ report\
 ```
 在 jenkins 的 jenkins.xml文件内，<arguments> 加入“-Dhudson.model.DirectoryBrowserSupport.CSP=”，最后重启jenkins服务即可
 
+-D後面接參數值
+
+
 一般預設位置
 C:\Program Files\Jenkins\jenkins.xml
 C:\Program Files (x86)\Jenkins\jenkins.xml
