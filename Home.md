@@ -23,7 +23,7 @@
 
 ### 建置
 
-* 遠端執行程式
+* [遠端執行程式](https://github.com/daniel-qa/Jenkins/wiki/%E9%81%A0%E7%AB%AF%E5%9F%B7%E8%A1%8C%E7%A8%8B%E5%BC%8F)
 
 Send files or execute commands over SSH before the build starts
 
