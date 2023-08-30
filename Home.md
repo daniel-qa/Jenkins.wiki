@@ -25,21 +25,6 @@
 
 * [遠端執行程式](https://github.com/daniel-qa/Jenkins/wiki/%E9%81%A0%E7%AB%AF%E5%9F%B7%E8%A1%8C%E7%A8%8B%E5%BC%8F)
 
-Send files or execute commands over SSH before the build starts
-
-> python + shell script
-
-> 顯示輸出結果
-在進階中設定 Verbose output in console
-
-```
-Verbose output in console
-?
-Select to enable an obscene amount of information to the Jenkins console 
-- only really useful to help track down problems.
-```
-
-
 
 ***
 * 備註:
