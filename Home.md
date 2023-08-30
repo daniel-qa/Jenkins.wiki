@@ -35,7 +35,8 @@ Send files or execute commands over SSH before the build starts
 ```
 Verbose output in console
 ?
-Select to enable an obscene amount of information to the Jenkins console - only really useful to help track down problems.
+Select to enable an obscene amount of information to the Jenkins console 
+- only really useful to help track down problems.
 ```
 
 
