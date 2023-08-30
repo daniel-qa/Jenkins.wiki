@@ -29,6 +29,15 @@ Send files or execute commands over SSH before the build starts
 
 > python + shell script
 
+> 顯示輸出結果
+在進階中設定 Verbose output in console
+
+```
+Verbose output in console
+?
+Select to enable an obscene amount of information to the Jenkins console - only really useful to help track down problems.
+```
+
 
 
 ***
